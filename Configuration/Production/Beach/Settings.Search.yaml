@@ -13,3 +13,5 @@ Flowpack:
           port: '%env:BEACH_ELASTICSEARCH_PORT%'
           username: '%env:BEACH_ELASTICSEARCH_USERNAME%'
           password: '%env:BEACH_ELASTICSEARCH_PASSWORD%'
+    transfer:
+      sslCaInfo: '%env:BEACH_ELASTICSEARCH_CA_FILE%'
