@@ -11,7 +11,7 @@ Flowpack:
         - scheme: 'https'
           host: '%env:BEACH_ELASTICSEARCH_HOSTNAME%'
           port: '%env:BEACH_ELASTICSEARCH_PORT%'
-          username: '%env:BEACH_ELASTICSEARCH_USERNAME%'
+          username: '%env:BEACH_ELASTICSEARCH_USER%'
           password: '%env:BEACH_ELASTICSEARCH_PASSWORD%'
     transfer:
       sslCaInfo: '%env:BEACH_ELASTICSEARCH_CA_FILE%'
